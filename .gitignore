@@ -1,0 +1,19 @@
+# Docker / Jellyfin Config
+# Nunca envie as pastas de dados do Jellyfin para o Git (são pesadas e contêm senhas)
+jellyfin-config/
+jellyfin-cache/
+
+# Mídia
+# Se a sua pasta de filmes estiver dentro da pasta do projeto, ignore-a
+/media/
+*.mp4
+*.mkv
+*.avi
+*.m4v
+
+# Sistema / OS
+.DS_Store
+Thumbs.db
+
+# Docker Logs
+*.log
